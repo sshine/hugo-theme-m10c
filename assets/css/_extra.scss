@@ -1,2 +1,27 @@
 // Do not add any CSS to this file in the theme sources.
 // This file can be overridden to add project-specific CSS.
+
+// Heading anchor links
+.post-content {
+  h1, h2, h3, h4, h5, h6 {
+    position: relative;
+
+    .heading-anchor {
+      position: absolute;
+      left: -1.2em;
+      padding-right: 0.5em;
+      text-decoration: none;
+      color: $primary-color;
+      opacity: 0;
+      transition: opacity 0.2s ease-in-out;
+
+      &:hover {
+        color: $primary-color;
+      }
+    }
+
+    &:hover .heading-anchor {
+      opacity: 1;
+    }
+  }
+}
